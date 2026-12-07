@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <!-- Etiqueta de Google (Google Ads / GTM-MVXRFKDX) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MVXRFKDX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cocinas a la Medida en Querétaro | Cocinas Integrales con Isla — FINEZZA</title>
@@ -739,6 +746,35 @@
         if (e.key === 'ArrowLeft') show(current - 1);
         if (e.key === 'ArrowRight') show(current + 1);
       });
+    })();
+  </script>
+  <!-- Conversiones de Google Ads -->
+  <script>
+    (function () {
+      // Lead Formulario Cocinas: se dispara al enviar el formulario #leadForm
+      var form = document.getElementById('leadForm');
+      if (form) {
+        form.addEventListener('submit', function () {
+          gtag('event', 'conversion', {
+            'send_to': 'AW-18586764524/3SpoCJTGtMcdEOyJ7p5F',
+            'value': 1.0,
+            'currency': 'MXN',
+            'transport_type': 'beacon'
+          });
+        }, true);
+      }
+
+      // Lead Clic WhatsApp: se dispara en cualquier clic a un enlace de wa.me
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+        if (!a) return;
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18586764524/_5hpCJrGtMcdEOyJ7p5F',
+          'value': 1.0,
+          'currency': 'MXN',
+          'transport_type': 'beacon'
+        });
+      }, true);
     })();
   </script>
 </body>
